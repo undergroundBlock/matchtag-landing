@@ -1,1 +1,1 @@
-{"version":1,"include":["/api/metrics","/api/analytics-qa"],"exclude":[]}
+{"version":1,"include":["/api/metrics"],"exclude":[]}
